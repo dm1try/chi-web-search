@@ -8,7 +8,7 @@ The bundle needs a SearXNG instance with its JSON API enabled (`json` in `search
 chi bundle install web-search
 ```
 
-Configure it under `bundles: web-search:` in `config.yml`:
+Configure it under `bundles: web-search:` in `config.yml`. Every setting is optional.
 
 ```yaml
 bundles:
